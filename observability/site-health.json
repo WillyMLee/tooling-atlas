@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "dataKind": "measured-health",
-  "generatedAt": "2026-12-13T04:39:35.937Z",
+  "generatedAt": "2026-12-14T03:50:36.684Z",
   "notice": "Live HTTP status and response latency. This does not prove authenticated workflows, scheduled jobs, or data freshness.",
   "summary": {
     "total": 15,
@@ -14,135 +14,135 @@
       "slug": "tooling-atlas",
       "status": "healthy",
       "httpStatus": 200,
-      "latencyMs": 343,
+      "latencyMs": 266,
       "finalUrl": "https://tooling-atlas.pages.dev/",
-      "checkedAt": "2026-12-13T04:39:32.097Z",
+      "checkedAt": "2026-12-14T03:50:32.885Z",
       "errorCode": ""
     },
     {
       "slug": "willymlee",
       "status": "healthy",
       "httpStatus": 200,
-      "latencyMs": 3297,
+      "latencyMs": 3043,
       "finalUrl": "https://willymlee.com/",
-      "checkedAt": "2026-12-13T04:39:35.093Z",
+      "checkedAt": "2026-12-14T03:50:35.718Z",
       "errorCode": ""
     },
     {
       "slug": "startup-radar",
       "status": "healthy",
       "httpStatus": 200,
-      "latencyMs": 203,
+      "latencyMs": 294,
       "finalUrl": "https://startup-funding-radar-edge.willymlee.workers.dev/",
-      "checkedAt": "2026-12-13T04:39:32.000Z",
+      "checkedAt": "2026-12-14T03:50:32.970Z",
       "errorCode": ""
     },
     {
       "slug": "earnings-intelligence",
       "status": "healthy",
       "httpStatus": 200,
-      "latencyMs": 442,
+      "latencyMs": 291,
       "finalUrl": "https://earnings-intelligence-pipeline.willymlee.workers.dev/",
-      "checkedAt": "2026-12-13T04:39:32.240Z",
+      "checkedAt": "2026-12-14T03:50:32.969Z",
       "errorCode": ""
     },
     {
       "slug": "crumb",
       "status": "healthy",
       "httpStatus": 200,
-      "latencyMs": 303,
+      "latencyMs": 353,
       "finalUrl": "https://crumb-recipe-journal.willymlee.workers.dev/",
-      "checkedAt": "2026-12-13T04:39:32.102Z",
+      "checkedAt": "2026-12-14T03:50:33.033Z",
       "errorCode": ""
     },
     {
       "slug": "mumblings",
       "status": "healthy",
       "httpStatus": 200,
-      "latencyMs": 349,
+      "latencyMs": 427,
       "finalUrl": "https://mumblings.pages.dev/",
-      "checkedAt": "2026-12-13T04:39:35.442Z",
+      "checkedAt": "2026-12-14T03:50:36.145Z",
       "errorCode": ""
     },
     {
       "slug": "margins-and-weather",
       "status": "healthy",
       "httpStatus": 200,
-      "latencyMs": 361,
+      "latencyMs": 506,
       "finalUrl": "https://margins-and-weather.pages.dev/",
-      "checkedAt": "2026-12-13T04:39:35.455Z",
+      "checkedAt": "2026-12-14T03:50:36.226Z",
       "errorCode": ""
     },
     {
       "slug": "cost-basis",
       "status": "healthy",
       "httpStatus": 200,
-      "latencyMs": 461,
+      "latencyMs": 192,
       "finalUrl": "https://cost-basis.pages.dev/",
-      "checkedAt": "2026-12-13T04:39:35.556Z",
+      "checkedAt": "2026-12-14T03:50:35.913Z",
       "errorCode": ""
     },
     {
       "slug": "seat-scout",
       "status": "healthy",
       "httpStatus": 200,
-      "latencyMs": 272,
+      "latencyMs": 179,
       "finalUrl": "https://seat-scout.willymlee.workers.dev/",
-      "checkedAt": "2026-12-13T04:39:35.368Z",
+      "checkedAt": "2026-12-14T03:50:35.901Z",
       "errorCode": ""
     },
     {
       "slug": "motiondeck",
       "status": "healthy",
       "httpStatus": 200,
-      "latencyMs": 208,
+      "latencyMs": 214,
       "finalUrl": "https://motiondeck-studio.pages.dev/",
-      "checkedAt": "2026-12-13T04:39:35.305Z",
+      "checkedAt": "2026-12-14T03:50:35.937Z",
       "errorCode": ""
     },
     {
       "slug": "sounddeck",
       "status": "healthy",
       "httpStatus": 200,
-      "latencyMs": 76,
+      "latencyMs": 220,
       "finalUrl": "https://sounddeck-icm.pages.dev/",
-      "checkedAt": "2026-12-13T04:39:35.632Z",
+      "checkedAt": "2026-12-14T03:50:36.446Z",
       "errorCode": ""
     },
     {
       "slug": "fleeting",
       "status": "healthy",
       "httpStatus": 200,
-      "latencyMs": 155,
+      "latencyMs": 457,
       "finalUrl": "https://fleeting-game.pages.dev/",
-      "checkedAt": "2026-12-13T04:39:35.712Z",
+      "checkedAt": "2026-12-14T03:50:36.684Z",
       "errorCode": ""
     },
     {
       "slug": "worth-more",
       "status": "healthy",
       "httpStatus": 200,
-      "latencyMs": 229,
+      "latencyMs": 274,
       "finalUrl": "https://worth-more-game.pages.dev/",
-      "checkedAt": "2026-12-13T04:39:35.787Z",
+      "checkedAt": "2026-12-14T03:50:36.503Z",
       "errorCode": ""
     },
     {
       "slug": "kaggriculture",
       "status": "healthy",
       "httpStatus": 200,
-      "latencyMs": 139,
+      "latencyMs": 341,
       "finalUrl": "https://kaggriculture-workbook.pages.dev/",
-      "checkedAt": "2026-12-13T04:39:35.697Z",
+      "checkedAt": "2026-12-14T03:50:36.570Z",
       "errorCode": ""
     },
     {
       "slug": "good-places-together",
       "status": "healthy",
       "httpStatus": 200,
-      "latencyMs": 378,
+      "latencyMs": 289,
       "finalUrl": "https://good-places-together.pages.dev/",
-      "checkedAt": "2026-12-13T04:39:35.937Z",
+      "checkedAt": "2026-12-14T03:50:36.519Z",
       "errorCode": ""
     }
   ]
